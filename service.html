@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Maxcare Solutions - Pest Control & Deep Cleaning Experts</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Premium Industry Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#1b733e',
+                        brandOrange: '#f97316',
+                        brandDark: '#111827',
+                    }
+                }
+            }
+        }
+        
+        // Navigation & Menu Utility Actions
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        function toggleDropdown(id) {
+            const dropdown = document.getElementById(id);
+            dropdown.classList.toggle('hidden');
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-brandGreen text-white text-xs py-2 px-4 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap justify-center sm:justify-start items-center gap-4">
+                <span><i class="fas fa-certificate text-brandOrange mr-1"></i> ISO Certified Pest Control Treatment Pro</span>
+                <span><i class="fas fa-map-marker-alt text-brandOrange mr-1"></i> Mumbai | Navi-Mumbai | Thane</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+919152526262" class="hover:underline"><i class="fas fa-phone-alt text-brandOrange mr-1"></i> +91 91525 26262</a>
+                <span class="bg-brandOrange text-brandDark px-2 py-0.5 rounded font-semibold animate-pulse">Free Consultation</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center relative">
+            <!-- Brand Logo Frame -->
+              <div class="flex items-center">
+    <a href="index.html" class="flex items-center gap-3">
+        <!-- Logo -->
+        <img src="Denpra_Logo_Crop.png" alt="Maxcare Solutions Logo" class="h-14 w-auto">
+
+        <!-- Company Name -->
+        <div>
+            <span class="text-2xl font-black tracking-tight text-brandOrange">
+            DENPRA<span class="text-brandGreen">SOLUTIONS PVT.LTD.</span>
+            </span>
+            <span class="block text-[9px] uppercase tracking-widest text-gray-500 font-bold -mt-1">
+                PEST CONTROL SERVICES AT YOUR DOORSTEP
+            </span>
+        </div>
+    </a>
+</div>
+
+            <!-- Desktop Primary Menu Layer with Mega Dropdown Matrix -->
+           <!-- Desktop Primary Menu Layer with Smooth Dropdown Matrix -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-gray-700 header-nav h-full">
+                <a href="index.html" class="hover:text-brandGreen transition py-6">Home</a>
+                <a href="about.html" class="hover:text-brandGreen transition py-6">About</a>
+                
+                <!-- Services Hover Dropdown Menu Component -->
+                <div class="relative group py-6">
+                   <a href="service.html" class="hover:text-brandGreen font-bold flex items-center gap-1 transition focus:outline-none cursor-pointer">
+    Our Services <i class="fas fa-chevron-down text-[10px] group-hover:rotate-180 transition-transform duration-200"></i>
+</a>
+                    
+                    <!-- Dropdown Options Stack Layer -->
+                    <div class="absolute left-0 top-full mt-0 w-56 bg-white border border-gray-100 rounded-b-xl shadow-xl hidden group-hover:block z-50 overflow-hidden transform opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <div class="py-2 text-xs font-semibold">
+                            <a href="service.html#pest-control-section" class="block px-4 py-3 text-gray-700 hover:bg-emerald-50 hover:text-brandGreen border-l-2 border-transparent hover:border-brandGreen transition">
+                                <i class="fas fa-shield-virus mr-2 text-gray-400"></i> Pest Control
+                            </a>
+                            <a href="service.html#cleaning-section" class="block px-4 py-3 text-gray-700 hover:bg-emerald-50 hover:text-brandGreen border-l-2 border-transparent hover:border-brandGreen transition">
+                                <i class="fas fa-broom mr-2 text-gray-400"></i> Cleaning Services
+                            </a>
+                            <a href="service.html#bird-protection-section" class="block px-4 py-3 text-gray-700 hover:bg-emerald-50 hover:text-brandGreen border-l-2 border-transparent hover:border-brandGreen transition">
+                                <i class="fas fa-border-none mr-2 text-gray-400"></i> Bird Protection
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="contact.html" class="hover:text-brandGreen transition py-6">Contact</a>
+            </nav>
+
+            <!-- Book Now Action CTA Button -->
+            <div class="hidden lg:block">
+                <a href="#callback-section" class="bg-brandGreen text-white px-6 py-2.5 rounded-lg text-sm font-semibold shadow hover:bg-opacity-90 transition inline-flex items-center gap-2">
+                    <i class="far fa-calendar-check text-brandOrange"></i> Book Now
+                </a>
+            </div>
+
+            <!-- Hamburger Button For Mobile Viewports -->
+            <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-gray-700 hover:text-brandGreen focus:outline-none">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Responsive Dynamic Drawer Layout Framework -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-100 bg-white px-4 py-3 space-y-2 max-h-[80vh] overflow-y-auto">
+            <a href="index.html" class="block py-2 text-gray-700 hover:text-brandGreen font-medium">Home</a>
+            <a href="about.html" class="block py-2 text-gray-700 hover:text-brandGreen font-medium">About</a>
+            
+            <!-- Mobile Navigation Category Breakdown Stack -->
+            <div class="border-t border-b border-gray-50 my-2 py-2">
+                <button onclick="toggleDropdown('mobile-mega-pest')" class="w-full flex justify-between items-center py-2 text-brandGreen font-bold text-xs uppercase tracking-wider focus:outline-none">
+                    <span>Pest Control Services</span> <i class="fas fa-chevron-down text-[10px]"></i>
+                </button>
+                <div id="mobile-mega-pest" class="hidden pl-4 bg-gray-50 rounded mt-1 text-xs py-1 space-y-2">
+                    <a href="service.html#pest-control-section" class="block py-1 text-gray-600">Termite Control Service</a>
+                    <a href="service.html#pest-control-section" class="block py-1 text-gray-600">Cockroach Control</a>
+                    <a href="service.html#pest-control-section" class="block py-1 text-gray-600">Bed Bug Treatment</a>
+                    <a href="service.html#pest-control-section" class="block py-1 text-gray-600">Rodent Control</a>
+                    <a href="service.html#pest-control-section" class="block py-1 text-gray-600">Mosquito Control</a>
+                </div>
+
+                <button onclick="toggleDropdown('mobile-mega-clean')" class="w-full flex justify-between items-center py-2 text-brandGreen font-bold text-xs uppercase tracking-wider mt-2 focus:outline-none">
+                    <span>Cleaning Services</span> <i class="fas fa-chevron-down text-[10px]"></i>
+                </button>
+                <div id="mobile-mega-clean" class="hidden pl-4 bg-gray-50 rounded mt-1 text-xs py-1 space-y-2">
+                    <a href="service.html#cleaning-section" class="block py-1 text-gray-600">Deep Home Cleaning</a>
+                    <a href="service.html#cleaning-section" class="block py-1 text-gray-600">Kitchen Deep Cleaning</a>
+                    <a href="service.html#cleaning-section" class="block py-1 text-gray-600">Mattress Cleaning</a>
+                    <a href="service.html#cleaning-section" class="block py-1 text-gray-600">Office Deep Cleaning</a>
+                </div>
+
+                <button onclick="toggleDropdown('mobile-mega-bird')" class="w-full flex justify-between items-center py-2 text-brandGreen font-bold text-xs uppercase tracking-wider mt-2 focus:outline-none">
+                    <span>Bird Protection & Grills</span> <i class="fas fa-chevron-down text-[10px]"></i>
+                </button>
+                <div id="mobile-mega-bird" class="hidden pl-4 bg-gray-50 rounded mt-1 text-xs py-1 space-y-2">
+                    <a href="service.html#bird-protection-section" class="block py-1 text-gray-600">HDPE Bird Netting</a>
+                    <a href="service.html#bird-protection-section" class="block py-1 text-gray-600">Invisible Safety Grills</a>
+                </div>
+            </div>
+
+            <a href="contact.html" class="block py-2 text-gray-700 hover:text-brandGreen font-medium">Contact Us</a>
+            <div class="pt-2">
+                <a href="#callback-section" class="w-full bg-brandGreen text-white text-center font-bold py-2.5 rounded-lg text-xs block shadow"><i class="far fa-calendar-check mr-1 text-brandOrange"></i> Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Subpage Breadcrumb Header Banner -->
+    <section class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-12 text-center relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <h1 class="text-3xl md:text-4xl font-black tracking-tight">Our Professional Services</h1>
+            <p class="text-gray-400 text-xs mt-2 tracking-widest uppercase">
+                <a href="index.html" class="hover:text-brandOrange">Home</a> &nbsp;//&nbsp; <span class="text-white">Services Matrix</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Category 1: Pest Control Services -->
+    <section id="pest-control-section" class="py-16 max-w-7xl mx-auto px-4">
+        <div class="border-b border-gray-200 pb-4 mb-8">
+            <span class="text-brandGreen text-xs font-black uppercase tracking-widest block"><i class="fas fa-shield-virus mr-1"></i> Advanced Hygiene Safeguards</span>
+            <h2 class="text-2xl md:text-3xl font-black text-gray-900">Residential & Commercial Pest Control Services</h2>
+            <p class="text-gray-500 text-xs mt-1">Odorless, safe, and herbal-based management treatments targeted at common health vectors.</p>
+        </div>
+
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <!-- 1. General Pest Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="General Pest Control" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">General Pest Control</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Comprehensive property protection covering common seasonal crawling pests, ants, and silverfish. Utilizes advanced safe botanical sprays to preserve clean indoor environments.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="generalpastcontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 2. Cockroach Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=600&q=80" alt="Cockroach Control" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Cockroach Control</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Keeps kitchens, dry pantries, and washrooms completely pest-free. Uses clean, odorless botanical gel baits that require no kitchen emptying and are completely safe for food preparation areas.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="cockroachpastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 3. Termite Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://media.istockphoto.com/id/1498477335/photo/young-man-chooses-to-use-termite-control-chemicals-that-are-not-toxic-to-humans-mixed-with.jpg?s=612x612&w=0&k=20&c=A6HurPVBXPXVRxanQFWoKG27blysHhpsDhxR6iOAmUk=" alt="Termite Treatment" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Termite Control Service</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Protects doors, structural frames, and wood furniture using our advanced drill-fill-seal system. We create safe subterranean barriers to eliminate entire wood-destroying colonies permanently.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="termitepastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 4. Bed Bug Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="data:image/jpeg;base64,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" alt="Bed Bug Treatment" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Bed Bug Treatment</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Eliminates deep infestations with targeted spray treatments on mattresses, bed frames, seams, and furniture. Stops bite cycles immediately for deep, healthy sleep.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="bedbugpastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 5. Rodent Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="data:image/jpeg;base64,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" alt="Rodent Control" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Rodent Control (Rats & Mice)</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Keeps pipelines, crawl spaces, basements, and waste zones clear of rats and mice. Uses safe baiting matrices and sturdy guard tracking traps to block entry and protect server wires from structural damage.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="ratmicepastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 6. Wood Borer Pest Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://cdn.rentokil.com/content/global/images/desktop/main_woodworm-technician.jpg" alt="Wood Borer Treatment" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Wood Borer Treatment</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Specialized localized chemical injection procedures targeting structural timber and premium plywood furniture. Halts dynamic internal tunneling activity to halt structural failure powder risks.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="woodborderpastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 7. Mosquito Control Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnIs5ofGou8LtBQS2tehbo9u4YbYK1axeEuA&s" alt="Mosquito Control" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Mosquito Control</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Reduces indoor health risks from dengue and malaria. Combines safe indoor misting with targeted outdoor larvae control to eliminate breeding spots and keep your property protected.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="mosquitopastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 8. Rat Guard Installation Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxhzK3CwzH1fu1g_FpXDiHtag8xhrGJlqXXw&s" alt="Rat Guard Installation" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Rat Guard Installation</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Heavy-duty metal barrier mesh profiling anchored dynamically onto drainage lines, high-rise service shafts, and external piping layouts to stop rodent travel patterns permanently.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="ratguardpastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 9. Bird Netting Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://productimages.withfloats.com/serviceimages/tile/6339c380da2f9bb147c70699Bird%20Netting" alt="Bird Netting Installation" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Bird Netting Services</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Premium UV-stabilized, high-density polyethylene (HDPE) netting configurations attached to robust frames to humanely isolate apartment balconies and building fascia from pigeon nests.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="birdnettingpastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 10. Termite Pre-Construction Box -->
+    <div class="bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSirOHT9ETzBNKy4Hhllg4aWmulSiKRc9GANA&s" alt="Pre-Construction Termite Treatment" class="w-full h-48 object-cover">
+            <div class="p-6 space-y-3">
+                <h3 class="text-lg font-bold text-gray-900">Pre-Construction Termite Control</h3>
+                <p class="text-gray-600 text-xs leading-relaxed">
+                    Foundation-level chemical barriers applied meticulously at subsurface construction stages to permanently shield concrete basements from micro-fracture wood-boring incursions.
+                </p>
+            </div>
+        </div>
+        <div class="mx-6 pb-4 pt-4 border-t border-gray-100 flex items-center justify-between text-[11px]">
+            <a href="preconstructionpastecontrol.html" class="text-gray-900 font-extrabold hover:underline">Read More &rarr;</a>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Category 2: Cleaning Services -->
+    <section id="cleaning-section" class="bg-gray-100 py-16 border-t border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="border-b border-gray-300 pb-4 mb-8">
+                <span class="text-brandGreen text-xs font-black uppercase tracking-widest block"><i class="fas fa-broom mr-1"></i> Sanitation & Restoration Run</span>
+                <h2 class="text-2xl md:text-3xl font-black text-gray-900">Professional Deep Cleaning Services</h2>
+                <p class="text-gray-500 text-xs mt-1">High-pressure mechanical dust extraction, scrubbing, and sanitization for pristine spaces.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+           
+    <!-- Deep Home Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&q=80" alt="Deep Home Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Deep Home Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Comprehensive ceiling-to-floor cleaning, floor polishing, window frame grease washing, and detailing for entire independent flats.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kitchen Deep Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=400&q=80" alt="Kitchen Deep Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Kitchen Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">De-greasing heavy modular chimneys, cleaning exhaust vents, scrubbing interior shelves, and sanitizing sink pipelines to keep cooking areas hygienic.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mattress Sanitization -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=400&q=80" alt="Mattress Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Mattress Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Deep vacuum extraction, water shampooing, and chemical sanitization to eliminate allergens, stains, sweat odors, and dust mites.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carpet Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6yOs0yj65gR_Uu6Z9nzcrEO1RBP_bNZ2afQ&s" alt="Carpet Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Carpet Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Industrial moisture-regulated foam injection and stain extraction that lifts embedded dirt from premium fabrics without ruining texture fabric loops.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sofa Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=400&q=80" alt="Sofa Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Sofa Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Deep chemical shampoo wash, surface disinfection, and specialized spot extraction handling designed perfectly for fabric and leather couches.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chair Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1505797149-43b0069ec26b?auto=format&fit=crop&w=400&q=80" alt="Chair Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Chair Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Targeted dynamic dust purging and high-pressure steam extraction for dining chairs, lounge pieces, and fabric office seating systems.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bathroom Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=80" alt="Bathroom Deep Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Bathroom Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Scale stain scrubbing, tile grout sanitization, mirror buffing, and complete antibacterial flushing to eliminate persistent biological odors.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Office Deep Cleaning -->
+    <div class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col justify-between border border-gray-100 hover:shadow-md transition">
+        <div>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=400&q=80" alt="Office Deep Cleaning" class="w-full h-40 object-cover">
+            <div class="p-5 space-y-2">
+                <h4 class="font-bold text-gray-900 text-sm">Office Deep Cleaning</h4>
+                <p class="text-gray-500 text-[11px] leading-relaxed">Cleans corporate workspaces, common meeting spaces, layout carpets, workstation chairs, and office utility setups with minimal operational disruption.</p>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 3: Bird Protection & Netting -->
+    <section id="bird-protection-section" class="py-16 max-w-7xl mx-auto px-4">
+        <div class="border-b border-gray-200 pb-4 mb-8">
+            <span class="text-brandGreen text-xs font-black uppercase tracking-widest block"><i class="fas fa-border-none mr-1"></i> Modern Balcony Architecture</span>
+            <h2 class="text-2xl md:text-3xl font-black text-gray-900">High-Durability Bird Protection & Safety Grills</h2>
+            <p class="text-gray-500 text-xs mt-1">Heavy-duty, weather-resistant structural systems that keep birds out without blocking your views.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Bird Netting -->
+            <div class="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
+                <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center text-brandGreen text-2xl shrink-0"><i class="fas fa-dove"></i></div>
+                <div class="space-y-2">
+                    <h3 class="text-lg font-bold text-gray-900">HDPE Bird Netting Installation</h3>
+                    <p class="text-gray-600 text-xs leading-relaxed">
+                        Uses long-lasting, UV-stabilized HDPE nets to keep pigeons from entering and nesting in balconies and open window wells. Clean, weather-resistant, and securely tied with stainless steel hooks to avoid loose ends.
+                    </p>
+                    <ul class="text-[11px] text-gray-500 space-y-1 pt-1">
+                        <li><i class="fas fa-check text-brandGreen"></i> No views blockage • Non-toxic humane protection</li>
+                        <li><i class="fas fa-check text-brandGreen"></i> Highly resistant to rust and tropical monsoon weather</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Invisible Grills -->
+            <div class="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
+                <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center text-brandGreen text-2xl shrink-0"><i class="fas fa-bars-staggered"></i></div>
+                <div class="space-y-2">
+                    <h3 class="text-lg font-bold text-gray-900">Premium Stainless Steel Invisible Grills</h3>
+                    <p class="text-gray-600 text-xs leading-relaxed">
+                        Replaces bulky traditional iron cages with sleek, high-strength stainless steel cable grids. Protects children and pets on high-rise balconies while keeping views clear and unobstructed.
+                    </p>
+                    <ul class="text-[11px] text-gray-500 space-y-1 pt-1">
+                        <li><i class="fas fa-check text-brandGreen"></i> Marine-grade 316 stainless steel wires</li>
+                        <li><i class="fas fa-check text-brandGreen"></i> Unobstructed ventilation and modern architectural styling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 4: Commercial Pest Management Matrix -->
+    <section id="commercial-section" class="bg-brandDark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+                <span class="text-brandOrange text-xs uppercase tracking-widest font-black">Zero-Tolerance Regulatory Compliance</span>
+                <h2 class="text-3xl font-black">Corporate & Commercial Pest Management</h2>
+                <p class="text-gray-400 text-xs">Customized Integrated Pest Management (IPM) systems tailored to support FDA, safety, and hygiene audits for your industry.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-800 bg-opacity-50 p-5 rounded-xl border border-gray-700">
+                    <i class="fas fa-industry text-brandOrange text-lg mb-2 block"></i>
+                    <h4 class="font-bold text-sm text-white">Manufacturing & Plants</h4>
+                    <p class="text-gray-400 text-xs mt-1 leading-relaxed">Protects large industrial lines from pest disruption, ensuring safe machine runtime and regulatory compliance.</p>
+                </div>
+                <div class="bg-gray-800 bg-opacity-50 p-5 rounded-xl border border-gray-700">
+                    <i class="fas fa-utensils text-brandOrange text-lg mb-2 block"></i>
+                    <h4 class="font-bold text-sm text-white">Hotels & Food Spaces</h4>
+                    <p class="text-gray-400 text-xs mt-1 leading-relaxed">Discreet nocturnal pest control routines that keep commercial kitchens clean and maintain your food handling license parameters.</p>
+                </div>
+                <div class="bg-gray-800 bg-opacity-50 p-5 rounded-xl border border-gray-700">
+                    <i class="fas fa-flask text-brandOrange text-lg mb-2 block"></i>
+                    <h4 class="font-bold text-sm text-white">Pharmaceutical Warehouses</h4>
+                    <p class="text-gray-400 text-xs mt-1 leading-relaxed">Strict contamination controls using zero-chemical quarantine barriers designed for complex medical handling zones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Booking Form Panel Area -->
+    <section class="py-16 max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-12" id="callback-section">
+        <div class="lg:col-span-7 space-y-6">
+            <span class="text-brandGreen text-xs uppercase tracking-widest font-black block">Seamless Operations</span>
+            <h2 class="text-3xl font-black text-gray-900 leading-tight">Schedule Your Treatment Plan with Max Care Today</h2>
+            <p class="text-gray-600 text-sm leading-relaxed">
+                Our customer support center matches residential flats and commercial spaces with safe, customized treatments. Leave your requirements below, and our area scheduling engineer will call you back to arrange a prompt inspection.
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-center text-xs">
+                <div class="bg-white p-4 border border-gray-100 rounded-xl shadow-sm">
+                    <div class="text-brandGreen font-black text-base">Step 1</div>
+                    <div class="text-gray-700 font-bold mt-0.5">Free Call Consultation</div>
+                </div>
+                <div class="bg-white p-4 border border-gray-100 rounded-xl shadow-sm">
+                    <div class="text-brandGreen font-black text-base">Step 2</div>
+                    <div class="text-gray-700 font-bold mt-0.5">On-Site Target Scan</div>
+                </div>
+                <div class="bg-white p-4 border border-gray-100 rounded-xl shadow-sm">
+                    <div class="text-brandGreen font-black text-base">Step 3</div>
+                    <div class="text-gray-700 font-bold mt-0.5">Eco-Safe Spray Run</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white border border-gray-200 rounded-2xl p-6 shadow-xl space-y-4">
+            <h3 class="text-lg font-bold text-gray-900 border-b border-gray-100 pb-2">Get a Quick Call Back!</h3>
+            <form class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-0.5">Name*</label>
+                    <input type="text" required class="w-full border border-gray-200 px-3 py-2 rounded-lg text-sm bg-gray-50 focus:outline-none focus:border-brandGreen">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-0.5">Mobile Number*</label>
+                    <input type="tel" required class="w-full border border-gray-200 px-3 py-2 rounded-lg text-sm bg-gray-50 focus:outline-none focus:border-brandGreen">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-0.5">Category*</label>
+                        <select class="w-full border border-gray-200 px-2 py-2 rounded-lg text-xs bg-gray-50 focus:outline-none focus:border-brandGreen text-gray-600">
+                            <option>Pest Control</option>
+                            <option>Deep Cleaning</option>
+                            <option>Balcony Protection</option>
+                            <option>Commercial IPM</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-gray-500 uppercase tracking-wider mb-0.5">Area Space*</label>
+                        <input type="number" required placeholder="Sq.Ft." class="w-full border border-gray-200 px-3 py-2 rounded-lg text-sm bg-gray-50 focus:outline-none focus:border-brandGreen">
+                    </div>
+                </div>
+             <a href="sms:+1234567890" class="w-full">
+  <button type="submit" class="w-full bg-brandOrange text-brandDark font-black text-sm py-3 rounded-lg shadow-md hover:bg-opacity-95 transition tracking-wide uppercase mt-1">
+    Send Request
+  </button>
+</a>
+            </form>
+        </div>
+    </section>
+
+    <!-- Comprehensive Columnar Footer Section Base Component Frame Layout -->
+    <footer class="bg-brandDark text-gray-300 py-12 text-xs border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="space-y-4">
+                <div class="text-xl font-black text-brandOrange tracking-tight">
+                    DENPRA <span class="text-brandGreen">SOLUTIONS</span>
+                </div>
+                <p class="text-gray-400 leading-relaxed">
+                    At Denpra Solutions, we provide professional pest control, deep cleaning, and specialized invisible safety netting setups across Mumbai, Thane, and Navi Mumbai regions. ISO-certified & government-verified operations.
+                </p>
+                <div class="flex gap-3 text-base pt-2">
+                    <a href="#" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brandGreen transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-brandGreen transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-white font-bold text-sm tracking-wide uppercase border-b border-gray-800 pb-2">Quick Menu</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">About Corporate Profile</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contact Desk Support</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy Agreement</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms & Conditions Structure</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-white font-bold text-sm tracking-wide uppercase border-b border-gray-800 pb-2">Our Core Services</h4>
+                <ul class="space-y-2 text-gray-400 grid grid-cols-1 gap-1">
+                    <li><a href="#" class="hover:text-white transition">General Pest Control</a></li>
+                    <li><a href="#" class="hover:text-white transition">Rat Guard Installation</a></li>
+                    <li><a href="#" class="hover:text-white transition">Bird Netting Wire Setup</a></li>
+                    <li><a href="#" class="hover:text-white transition">Termite Post-Treatment</a></li>
+                    <li><a href="#" class="hover:text-white transition">Pre-Construction Termite Management</a></li>
+                    <li><a href="#" class="hover:text-white transition">Commercial Business Solutions</a></li>
+                    <li><a href="#" class="hover:text-white transition">Deep Home Asset Cleaning</a></li>
+                    <li><a href="#" class="hover:text-white transition">Invisible Security Grillwork</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-white font-bold text-sm tracking-wide uppercase border-b border-gray-800 pb-2">Registered Offices Hub</h4>
+                <div class="space-y-3 text-gray-400 leading-relaxed text-[11px]">
+                    <p>
+                        <strong class="text-white block font-sans">HQ Registered Office :</strong>
+                        106, Orchid Plaza, S.V Road, Near Ravindra Hotel, Dahisar (East), Mumbai - 400068
+                    </p>
+                    <p>
+                        <strong class="text-white block font-sans">Contact Line Desk Routing:</strong>
+                        Sales Link: 086-5555-2444 / 086-5555-0777 <br>
+                        Support Line: 086-5555-9444 / 091-5252-8181 <br>
+                        Corporate Helpline: 091-5252-6262
+                    </p>
+                    <p>
+                        <strong class="text-white block font-sans">Mail Address channels:</strong>
+                        info@denprasolutions.com / sales@denprasolutions.com
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-6 border-t border-gray-800 text-center text-gray-500 text-[11px] flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>© 2026 - Denpra Solutions PVT. LTD. All Rights Reserved.</p>
+            <div class="flex flex-wrap justify-center gap-2 text-[10px] uppercase text-gray-600">
+                <span>Govt of Maharashtra Approved</span> • <span>ISO 9001:2015 Certified</span> • <span>PCAI Member</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
